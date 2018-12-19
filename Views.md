@@ -4,7 +4,7 @@ View are considered a server and their mechanism and rendering system is hosted 
 to show a view in Luna there is many methods that you can use.
 
 ## Usage
-First method of showing a view is by effect a view to a certain url route, example: `Router::home()->view("Home",/*engine*/ "Twing*/);`
+First method of showing a view is by effect a view to a certain url route, example: `Router::home()->view("Home",/*engine*/ "Twing);`
 or you  can use the view facade:
 ```
 $v = new View("Twing");
