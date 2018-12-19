@@ -9,7 +9,7 @@ First thing you do is setting the home route by
 `Router::home('Main@index');`
 this will call the function `index` in controller `Main`
 **Notice:** that callback methods can take many forms, here are most of them:
- - Controller invoke function: `Router::home('Controller');`
+ - Controller invoke function: `Router::home('Controller');` //calling the invoke method
  - Controller method : `Router::home('Controller@Method');`
  - Callable function: `Router::home( function($data){} );`
  - View: `Router::home()->view('View', /* template engine */ 'twing');`
